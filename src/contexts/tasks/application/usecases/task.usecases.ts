@@ -21,7 +21,7 @@ export class TaskUseCases implements TaskUseCasesPort {
     return this.taskRepository.getAll();
   }
 
-  async update(task: Partial<Task>): Promise<Task> {
+  async update(task: Task): Promise<Task> {
     return this.taskRepository.update(task);
   }
 

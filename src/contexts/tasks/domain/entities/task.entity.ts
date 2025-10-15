@@ -35,4 +35,16 @@ export class Task {
   public changeStatus(newStatus: TaskStatus) {
     this.status = newStatus;
   }
+
+  public getId(): string {
+    return this.id;
+  }
+
+  public getTitle(): string {
+    return this.title;
+  }
+
+  public getStatus(): TaskStatus {
+    return this.status;
+  }
 }

@@ -1,8 +1,8 @@
 import { Logger } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { NestFactory } from '@nestjs/core';
-import { AppModule } from './app/app.module';
-import { setAppConfig } from './app/set-app-config';
+import { AppModule } from './contexts/tasks/infrastructure/framework/nestjs/app/app.module';
+import { setAppConfig } from './contexts/tasks/infrastructure/framework/nestjs/app/set-app-config';
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
